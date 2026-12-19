@@ -1,0 +1,12 @@
+a = [10,20,30,40,50,60,70,80,90,100]
+print(a)
+a.insert(2,40)
+print("After insert",a)
+a.append(80)
+print("After append",a)
+a.remove(100)
+print("After remove",a)
+a.pop()
+print("After pop",a)
+a.sort()
+print("After sort",a)
